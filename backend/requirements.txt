@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+python-jose
+passlib==1.7.4
+bcrypt==4.0.1
+pandas
+python-multipart
+pillow
+pytesseract
+slowapi

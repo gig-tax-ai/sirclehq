@@ -1,0 +1,4 @@
+transaction_date,merchant_name,description,amount,transaction_type,category_id
+2026-05-29,Shell Gas Station,Fuel purchase,45.87,expense,3
+2026-05-29,Uber Eats,Weekly payout,623.14,income,17
+2026-05-29,McDonald's,Business meal,18.42,expense,7

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Backend secrets
+backend/.env
+backend/uploads/
+uploads/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Docker
+*.log
+
+# Database backups with data
+sql/rc1_full_backup.sql
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
